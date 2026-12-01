@@ -6,12 +6,12 @@ Sitio web de **SavialoeFresh** — infusiones de aloe vera 100% natural combinad
 
 ## Contenido
 
-- `index.html` — el sitio completo, con el logo.
-- `assets/` — imágenes originales de la marca como respaldo.
+- `index.html` — el sitio.
+- `assets/` — imágenes de la marca.
 
-## Ver en local
+## Para ver en local!
 
-Abre `index.html` en el navegador, o levanta un servidor simple:
+Abre `index.html` o levanta un servidor con bash:
 
 ```bash
 python -m http.server 5173
@@ -19,11 +19,5 @@ python -m http.server 5173
 
 ## Publicación
 
-Es un sitio estático: se puede publicar en Vercel, Netlify o GitHub Pages sin compilación.
 
-Las fotos de ambientación provienen de [Unsplash](https://unsplash.com) (licencia de uso libre).
-
-## Contacto
-
-- Instagram: [@savialoe.fresh.cl](https://www.instagram.com/savialoe.fresh.cl/)
-- WhatsApp: [+56 9 5043 1146](https://wa.me/56950431146)
+Las fotos de ambientación se sacaron de [Unsplash](https://unsplash.com) con la licencia de uso libre :)
